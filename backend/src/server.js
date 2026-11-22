@@ -4,6 +4,7 @@ import categoryRouter from './modules/category/category.routes.js';
 import {pool} from './db/pool.js';
 import productRouter from './modules/product/product.routes.js';
 import customerRouter from './modules/customer/customer.routes.js';
+import orderRouter from './modules/order/order.routes.js';
 
 const PORT = Number(process.env.PORT || 8000);
 
@@ -29,6 +30,7 @@ async function bootstrap() {
         app.use('/api/categories', categoryRouter);
         app.use('/api/products', productRouter);
         app.use('/api/customers', customerRouter);
+        app.use("/api/orders", orderRouter)
 
     } catch (error) {
         console.error('Application startup failed:', error);

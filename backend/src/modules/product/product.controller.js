@@ -220,7 +220,7 @@ export async function deleteProduct(req, res) {
     } catch (error) {
         if (error.code === '23503') {
             return res.status(409).json({
-                message: 'Product is referenced by existing orders',
+                message: 'Product is referenced by existing order',
             });
         }
 

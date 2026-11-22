@@ -194,7 +194,7 @@ export async function deleteCustomer(req, res) {
     } catch (error) {
         if (error.code === '23503') {
             return res.status(409).json({
-                message: 'Customer has existing orders and cannot be deleted',
+                message: 'Customer has existing order and cannot be deleted',
             });
         }
 
