@@ -29,8 +29,7 @@ CREATE TABLE "order"
     id          INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     customer_id INT         NOT NULL,
     ordered_at  TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-    status      VARCHAR(20) NOT NULL DEFAULT 'PLACED'
-        CHECK (status = 'PLACED'),
+    status      VARCHAR(20) NOT NULL DEFAULT 'PLACED',
 
     CONSTRAINT fk_customer_order
         FOREIGN KEY (customer_id)
