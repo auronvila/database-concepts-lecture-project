@@ -80,3 +80,28 @@ export function validateCreateOrder(body) {
         },
     };
 }
+
+export const ORDER_STATUSES = ['PLACED', 'SHIPPED', 'DELIVERED', 'CANCELLED'];
+
+export function parseId(raw) {
+    if (!/^\d+$/.test(raw)) return null;
+
+    const id = Number(raw);
+    return isPositiveInteger(id) ? id : null;
+}
+
+export function validateStatusChange(body) {
+    const status = body?.status;
+
+    if (typeof status !== 'string') {
+        return {error: 'status must be a string'};
+    }
+
+    const normalized = status.trim().toUpperCase();
+
+    if (!ORDER_STATUSES.includes(normalized)) {
+        return {error: `status must be one of ${ORDER_STATUSES.join(', ')}`};
+    }
+
+    return {value: {status: normalized}};
+}
