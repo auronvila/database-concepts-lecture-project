@@ -1,0 +1,101 @@
+query,run,execution_time_ms,planning_time_ms,root_plan,shared_hit_blocks,shared_read_blocks
+Q1_customer_orders,1,0.006,0.018,Index Scan,3,0
+Q1_customer_orders,2,0.005,0.017,Index Scan,3,0
+Q1_customer_orders,3,0.008,0.02,Index Scan,3,0
+Q1_customer_orders,4,0.009,0.028,Index Scan,3,0
+Q1_customer_orders,5,0.01,0.042,Index Scan,3,0
+Q1_customer_orders,6,0.011,0.034,Index Scan,3,0
+Q1_customer_orders,7,0.008,0.024,Index Scan,3,0
+Q1_customer_orders,8,0.006,0.018,Index Scan,3,0
+Q1_customer_orders,9,0.005,0.016,Index Scan,3,0
+Q1_customer_orders,10,0.005,0.018,Index Scan,3,0
+Q1_customer_orders,11,0.005,0.015,Index Scan,3,0
+Q1_customer_orders,12,0.005,0.014,Index Scan,3,0
+Q1_customer_orders,13,0.01,0.034,Index Scan,3,0
+Q1_customer_orders,14,0.007,0.022,Index Scan,3,0
+Q1_customer_orders,15,0.005,0.018,Index Scan,3,0
+Q1_customer_orders,16,0.005,0.016,Index Scan,3,0
+Q1_customer_orders,17,0.005,0.015,Index Scan,3,0
+Q1_customer_orders,18,0.005,0.015,Index Scan,3,0
+Q1_customer_orders,19,0.005,0.015,Index Scan,3,0
+Q1_customer_orders,20,0.005,0.015,Index Scan,3,0
+Q2_order_status,1,0.737,0.042,Index Scan,5008,0
+Q2_order_status,2,0.696,0.042,Index Scan,5008,0
+Q2_order_status,3,0.757,0.039,Index Scan,5008,0
+Q2_order_status,4,0.819,0.056,Index Scan,5008,0
+Q2_order_status,5,0.719,0.037,Index Scan,5008,0
+Q2_order_status,6,0.682,0.032,Index Scan,5008,0
+Q2_order_status,7,0.654,0.027,Index Scan,5008,0
+Q2_order_status,8,0.637,0.029,Index Scan,5008,0
+Q2_order_status,9,0.643,0.022,Index Scan,5008,0
+Q2_order_status,10,0.63,0.028,Index Scan,5008,0
+Q2_order_status,11,0.677,0.03,Index Scan,5008,0
+Q2_order_status,12,0.666,0.026,Index Scan,5008,0
+Q2_order_status,13,0.631,0.028,Index Scan,5008,0
+Q2_order_status,14,0.63,0.023,Index Scan,5008,0
+Q2_order_status,15,0.63,0.024,Index Scan,5008,0
+Q2_order_status,16,0.628,0.023,Index Scan,5008,0
+Q2_order_status,17,0.676,0.022,Index Scan,5008,0
+Q2_order_status,18,0.628,0.018,Index Scan,5008,0
+Q2_order_status,19,0.632,0.03,Index Scan,5008,0
+Q2_order_status,20,0.644,0.023,Index Scan,5008,0
+Q3_sales_analysis,1,6.679,0.158,Limit,201,0
+Q3_sales_analysis,2,6.845,0.173,Limit,201,0
+Q3_sales_analysis,3,6.26,0.199,Limit,201,0
+Q3_sales_analysis,4,6.823,0.157,Limit,201,0
+Q3_sales_analysis,5,6.312,0.177,Limit,201,0
+Q3_sales_analysis,6,6.949,0.135,Limit,201,0
+Q3_sales_analysis,7,6.111,0.168,Limit,201,0
+Q3_sales_analysis,8,7.885,0.151,Limit,201,0
+Q3_sales_analysis,9,6.527,0.181,Limit,201,0
+Q3_sales_analysis,10,6.232,0.133,Limit,201,0
+Q3_sales_analysis,11,7.631,0.277,Limit,201,0
+Q3_sales_analysis,12,6.188,0.161,Limit,201,0
+Q3_sales_analysis,13,6.858,0.149,Limit,201,0
+Q3_sales_analysis,14,7.149,0.165,Limit,201,0
+Q3_sales_analysis,15,6.871,0.138,Limit,201,0
+Q3_sales_analysis,16,6.973,0.185,Limit,201,0
+Q3_sales_analysis,17,6.585,0.169,Limit,201,0
+Q3_sales_analysis,18,8.389,0.123,Limit,201,0
+Q3_sales_analysis,19,8.835,0.205,Limit,201,0
+Q3_sales_analysis,20,6.717,0.199,Limit,201,0
+Q4_low_stock,1,0.032,0.027,Sort,11,0
+Q4_low_stock,2,0.029,0.025,Sort,11,0
+Q4_low_stock,3,0.03,0.026,Sort,11,0
+Q4_low_stock,4,0.029,0.025,Sort,11,0
+Q4_low_stock,5,0.028,0.022,Sort,11,0
+Q4_low_stock,6,0.027,0.021,Sort,11,0
+Q4_low_stock,7,0.027,0.021,Sort,11,0
+Q4_low_stock,8,0.032,0.024,Sort,11,0
+Q4_low_stock,9,0.029,0.024,Sort,11,0
+Q4_low_stock,10,0.039,0.043,Sort,11,0
+Q4_low_stock,11,0.042,0.033,Sort,11,0
+Q4_low_stock,12,0.03,0.025,Sort,11,0
+Q4_low_stock,13,0.03,0.025,Sort,11,0
+Q4_low_stock,14,0.029,0.024,Sort,11,0
+Q4_low_stock,15,0.027,0.021,Sort,11,0
+Q4_low_stock,16,0.026,0.022,Sort,11,0
+Q4_low_stock,17,0.027,0.021,Sort,11,0
+Q4_low_stock,18,0.026,0.021,Sort,11,0
+Q4_low_stock,19,0.027,0.02,Sort,11,0
+Q4_low_stock,20,0.026,0.021,Sort,11,0
+Q5_category_revenue,1,12.439,0.261,Sort,202,0
+Q5_category_revenue,2,13.303,0.235,Sort,202,0
+Q5_category_revenue,3,11.537,0.246,Sort,202,0
+Q5_category_revenue,4,13.623,0.182,Sort,202,0
+Q5_category_revenue,5,11.95,0.252,Sort,202,0
+Q5_category_revenue,6,12.606,0.2,Sort,202,0
+Q5_category_revenue,7,13.06,0.214,Sort,202,0
+Q5_category_revenue,8,12.717,0.266,Sort,202,0
+Q5_category_revenue,9,13.858,0.218,Sort,202,0
+Q5_category_revenue,10,13.791,0.41,Sort,202,0
+Q5_category_revenue,11,13.857,0.443,Sort,202,0
+Q5_category_revenue,12,13.295,0.227,Sort,202,0
+Q5_category_revenue,13,12.865,0.229,Sort,202,0
+Q5_category_revenue,14,12.835,0.188,Sort,202,0
+Q5_category_revenue,15,11.963,0.24,Sort,202,0
+Q5_category_revenue,16,12.984,0.186,Sort,202,0
+Q5_category_revenue,17,12.458,0.233,Sort,202,0
+Q5_category_revenue,18,11.851,0.211,Sort,202,0
+Q5_category_revenue,19,11.928,0.212,Sort,202,0
+Q5_category_revenue,20,11.761,0.229,Sort,202,0

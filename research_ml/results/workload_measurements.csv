@@ -1,0 +1,679 @@
+query,parameter,method,run,execution_time_ms,planning_time_ms,plan_type,result_rows
+Q1_customer_orders,1,Baseline,1,0.378,1.577,Sort,10.0
+Q1_customer_orders,1,Baseline,2,0.28,0.044,Sort,10.0
+Q1_customer_orders,1,Baseline,3,0.281,0.033,Sort,10.0
+Q1_customer_orders,2,Baseline,1,0.246,0.027,Sort,10.0
+Q1_customer_orders,2,Baseline,2,0.202,0.02,Sort,10.0
+Q1_customer_orders,2,Baseline,3,0.208,0.021,Sort,10.0
+Q1_customer_orders,3,Baseline,1,0.195,0.018,Sort,10.0
+Q1_customer_orders,3,Baseline,2,0.194,0.017,Sort,10.0
+Q1_customer_orders,3,Baseline,3,0.212,0.029,Sort,10.0
+Q1_customer_orders,4,Baseline,1,0.208,0.041,Sort,10.0
+Q1_customer_orders,4,Baseline,2,0.196,0.019,Sort,10.0
+Q1_customer_orders,4,Baseline,3,0.197,0.022,Sort,10.0
+Q1_customer_orders,5,Baseline,1,0.185,0.016,Sort,10.0
+Q1_customer_orders,5,Baseline,2,0.204,0.015,Sort,10.0
+Q1_customer_orders,5,Baseline,3,0.199,0.015,Sort,10.0
+Q1_customer_orders,6,Baseline,1,0.182,0.013,Sort,10.0
+Q1_customer_orders,6,Baseline,2,0.186,0.013,Sort,10.0
+Q1_customer_orders,6,Baseline,3,0.198,0.014,Sort,10.0
+Q1_customer_orders,7,Baseline,1,0.194,0.015,Sort,10.0
+Q1_customer_orders,7,Baseline,2,0.195,0.014,Sort,10.0
+Q1_customer_orders,7,Baseline,3,0.199,0.014,Sort,10.0
+Q1_customer_orders,8,Baseline,1,0.195,0.014,Sort,10.0
+Q1_customer_orders,8,Baseline,2,0.207,0.013,Sort,10.0
+Q1_customer_orders,8,Baseline,3,0.211,0.015,Sort,10.0
+Q1_customer_orders,9,Baseline,1,0.266,0.024,Sort,10.0
+Q1_customer_orders,9,Baseline,2,0.243,0.032,Sort,10.0
+Q1_customer_orders,9,Baseline,3,0.25,0.023,Sort,10.0
+Q1_customer_orders,10,Baseline,1,0.242,0.031,Sort,10.0
+Q1_customer_orders,10,Baseline,2,0.265,0.023,Sort,10.0
+Q1_customer_orders,10,Baseline,3,0.238,0.032,Sort,10.0
+Q1_customer_orders,11,Baseline,1,0.209,0.027,Sort,10.0
+Q1_customer_orders,11,Baseline,2,0.211,0.017,Sort,10.0
+Q1_customer_orders,11,Baseline,3,0.235,0.029,Sort,10.0
+Q1_customer_orders,12,Baseline,1,0.23,0.029,Sort,10.0
+Q1_customer_orders,12,Baseline,2,0.234,0.034,Sort,10.0
+Q1_customer_orders,12,Baseline,3,0.227,0.025,Sort,10.0
+Q1_customer_orders,13,Baseline,1,0.213,0.034,Sort,10.0
+Q1_customer_orders,13,Baseline,2,0.21,0.027,Sort,10.0
+Q1_customer_orders,13,Baseline,3,0.202,0.026,Sort,10.0
+Q1_customer_orders,14,Baseline,1,0.218,0.025,Sort,10.0
+Q1_customer_orders,14,Baseline,2,0.204,0.018,Sort,10.0
+Q1_customer_orders,14,Baseline,3,0.224,0.022,Sort,10.0
+Q1_customer_orders,15,Baseline,1,0.232,0.03,Sort,10.0
+Q1_customer_orders,15,Baseline,2,0.207,0.032,Sort,10.0
+Q1_customer_orders,15,Baseline,3,0.218,0.026,Sort,10.0
+Q1_customer_orders,16,Baseline,1,0.211,0.027,Sort,10.0
+Q1_customer_orders,16,Baseline,2,0.206,0.026,Sort,10.0
+Q1_customer_orders,16,Baseline,3,0.209,0.018,Sort,10.0
+Q1_customer_orders,17,Baseline,1,0.207,0.024,Sort,10.0
+Q1_customer_orders,17,Baseline,2,0.213,0.026,Sort,10.0
+Q1_customer_orders,17,Baseline,3,0.207,0.023,Sort,10.0
+Q1_customer_orders,18,Baseline,1,0.2,0.017,Sort,10.0
+Q1_customer_orders,18,Baseline,2,0.209,0.015,Sort,10.0
+Q1_customer_orders,18,Baseline,3,0.212,0.015,Sort,10.0
+Q1_customer_orders,19,Baseline,1,0.196,0.014,Sort,10.0
+Q1_customer_orders,19,Baseline,2,0.197,0.014,Sort,10.0
+Q1_customer_orders,19,Baseline,3,0.204,0.015,Sort,10.0
+Q1_customer_orders,20,Baseline,1,0.198,0.014,Sort,10.0
+Q1_customer_orders,20,Baseline,2,0.193,0.014,Sort,10.0
+Q1_customer_orders,20,Baseline,3,0.203,0.014,Sort,10.0
+Q1_customer_orders,21,Baseline,1,0.21,0.015,Sort,10.0
+Q1_customer_orders,21,Baseline,2,0.207,0.015,Sort,10.0
+Q1_customer_orders,21,Baseline,3,0.223,0.016,Sort,10.0
+Q1_customer_orders,22,Baseline,1,0.214,0.015,Sort,10.0
+Q1_customer_orders,22,Baseline,2,0.222,0.017,Sort,10.0
+Q1_customer_orders,22,Baseline,3,0.22,0.016,Sort,10.0
+Q1_customer_orders,23,Baseline,1,0.216,0.015,Sort,10.0
+Q1_customer_orders,23,Baseline,2,0.22,0.017,Sort,10.0
+Q1_customer_orders,23,Baseline,3,0.208,0.015,Sort,10.0
+Q1_customer_orders,24,Baseline,1,0.222,0.015,Sort,10.0
+Q1_customer_orders,24,Baseline,2,0.214,0.015,Sort,10.0
+Q1_customer_orders,24,Baseline,3,0.214,0.016,Sort,10.0
+Q1_customer_orders,25,Baseline,1,0.215,0.015,Sort,10.0
+Q1_customer_orders,25,Baseline,2,0.214,0.015,Sort,10.0
+Q1_customer_orders,25,Baseline,3,0.223,0.015,Sort,10.0
+Q1_customer_orders,26,Baseline,1,0.222,0.017,Sort,10.0
+Q1_customer_orders,26,Baseline,2,0.244,0.037,Sort,10.0
+Q1_customer_orders,26,Baseline,3,0.237,0.025,Sort,10.0
+Q1_customer_orders,27,Baseline,1,0.236,0.022,Sort,10.0
+Q1_customer_orders,27,Baseline,2,0.237,0.031,Sort,10.0
+Q1_customer_orders,27,Baseline,3,0.237,0.027,Sort,10.0
+Q1_customer_orders,28,Baseline,1,0.228,0.026,Sort,10.0
+Q1_customer_orders,28,Baseline,2,0.249,0.023,Sort,10.0
+Q1_customer_orders,28,Baseline,3,0.222,0.025,Sort,10.0
+Q1_customer_orders,29,Baseline,1,0.225,0.02,Sort,10.0
+Q1_customer_orders,29,Baseline,2,0.221,0.017,Sort,10.0
+Q1_customer_orders,29,Baseline,3,0.221,0.02,Sort,10.0
+Q1_customer_orders,30,Baseline,1,0.229,0.032,Sort,10.0
+Q1_customer_orders,30,Baseline,2,0.24,0.031,Sort,10.0
+Q1_customer_orders,30,Baseline,3,0.22,0.03,Sort,10.0
+Q1_customer_orders,31,Baseline,1,0.228,0.026,Sort,10.0
+Q1_customer_orders,31,Baseline,2,0.226,0.02,Sort,10.0
+Q1_customer_orders,31,Baseline,3,0.222,0.018,Sort,10.0
+Q1_customer_orders,32,Baseline,1,0.215,0.016,Sort,10.0
+Q1_customer_orders,32,Baseline,2,0.216,0.015,Sort,10.0
+Q1_customer_orders,32,Baseline,3,0.209,0.015,Sort,10.0
+Q1_customer_orders,33,Baseline,1,0.202,0.014,Sort,10.0
+Q1_customer_orders,33,Baseline,2,0.2,0.015,Sort,10.0
+Q1_customer_orders,33,Baseline,3,0.202,0.014,Sort,10.0
+Q1_customer_orders,34,Baseline,1,0.202,0.015,Sort,10.0
+Q1_customer_orders,34,Baseline,2,0.218,0.024,Sort,10.0
+Q1_customer_orders,34,Baseline,3,0.254,0.021,Sort,10.0
+Q1_customer_orders,35,Baseline,1,0.229,0.03,Sort,10.0
+Q1_customer_orders,35,Baseline,2,0.208,0.026,Sort,10.0
+Q1_customer_orders,35,Baseline,3,0.197,0.02,Sort,10.0
+Q1_customer_orders,36,Baseline,1,0.201,0.016,Sort,10.0
+Q1_customer_orders,36,Baseline,2,0.209,0.015,Sort,10.0
+Q1_customer_orders,36,Baseline,3,0.201,0.014,Sort,10.0
+Q1_customer_orders,37,Baseline,1,0.198,0.015,Sort,10.0
+Q1_customer_orders,37,Baseline,2,0.206,0.014,Sort,10.0
+Q1_customer_orders,37,Baseline,3,0.203,0.015,Sort,10.0
+Q1_customer_orders,38,Baseline,1,0.198,0.016,Sort,10.0
+Q1_customer_orders,38,Baseline,2,0.206,0.015,Sort,10.0
+Q1_customer_orders,38,Baseline,3,0.202,0.015,Sort,10.0
+Q1_customer_orders,39,Baseline,1,0.227,0.016,Sort,10.0
+Q1_customer_orders,39,Baseline,2,0.232,0.017,Sort,10.0
+Q1_customer_orders,39,Baseline,3,0.226,0.017,Sort,10.0
+Q1_customer_orders,40,Baseline,1,0.263,0.018,Sort,10.0
+Q1_customer_orders,40,Baseline,2,0.27,0.036,Sort,10.0
+Q1_customer_orders,40,Baseline,3,0.272,0.026,Sort,10.0
+Q1_customer_orders,41,Baseline,1,0.274,0.034,Sort,10.0
+Q1_customer_orders,41,Baseline,2,0.259,0.031,Sort,10.0
+Q1_customer_orders,41,Baseline,3,0.248,0.028,Sort,10.0
+Q1_customer_orders,42,Baseline,1,0.248,0.026,Sort,10.0
+Q1_customer_orders,42,Baseline,2,0.248,0.02,Sort,10.0
+Q1_customer_orders,42,Baseline,3,0.237,0.018,Sort,10.0
+Q1_customer_orders,43,Baseline,1,0.232,0.017,Sort,10.0
+Q1_customer_orders,43,Baseline,2,0.242,0.025,Sort,10.0
+Q1_customer_orders,43,Baseline,3,0.234,0.031,Sort,10.0
+Q1_customer_orders,44,Baseline,1,0.253,0.033,Sort,10.0
+Q1_customer_orders,44,Baseline,2,0.22,0.029,Sort,10.0
+Q1_customer_orders,44,Baseline,3,0.219,0.022,Sort,10.0
+Q1_customer_orders,45,Baseline,1,0.217,0.027,Sort,10.0
+Q1_customer_orders,45,Baseline,2,0.214,0.023,Sort,10.0
+Q1_customer_orders,45,Baseline,3,0.201,0.021,Sort,10.0
+Q1_customer_orders,46,Baseline,1,0.209,0.015,Sort,10.0
+Q1_customer_orders,46,Baseline,2,0.198,0.014,Sort,10.0
+Q1_customer_orders,46,Baseline,3,0.197,0.014,Sort,10.0
+Q1_customer_orders,47,Baseline,1,0.198,0.014,Sort,10.0
+Q1_customer_orders,47,Baseline,2,0.201,0.013,Sort,10.0
+Q1_customer_orders,47,Baseline,3,0.206,0.015,Sort,10.0
+Q1_customer_orders,48,Baseline,1,0.197,0.014,Sort,10.0
+Q1_customer_orders,48,Baseline,2,0.209,0.028,Sort,10.0
+Q1_customer_orders,48,Baseline,3,0.197,0.019,Sort,10.0
+Q1_customer_orders,49,Baseline,1,0.204,0.022,Sort,10.0
+Q1_customer_orders,49,Baseline,2,0.202,0.018,Sort,10.0
+Q1_customer_orders,49,Baseline,3,0.204,0.015,Sort,10.0
+Q1_customer_orders,50,Baseline,1,0.204,0.015,Sort,10.0
+Q1_customer_orders,50,Baseline,2,0.208,0.015,Sort,10.0
+Q1_customer_orders,50,Baseline,3,0.19,0.014,Sort,10.0
+Q1_customer_orders,51,Baseline,1,0.197,0.013,Sort,10.0
+Q1_customer_orders,51,Baseline,2,0.205,0.014,Sort,10.0
+Q1_customer_orders,51,Baseline,3,0.191,0.013,Sort,10.0
+Q1_customer_orders,52,Baseline,1,0.194,0.014,Sort,10.0
+Q1_customer_orders,52,Baseline,2,0.238,0.017,Sort,10.0
+Q1_customer_orders,52,Baseline,3,0.245,0.031,Sort,10.0
+Q1_customer_orders,53,Baseline,1,0.293,0.023,Sort,10.0
+Q1_customer_orders,53,Baseline,2,0.243,0.02,Sort,10.0
+Q1_customer_orders,53,Baseline,3,0.225,0.018,Sort,10.0
+Q1_customer_orders,54,Baseline,1,0.224,0.016,Sort,10.0
+Q1_customer_orders,54,Baseline,2,0.222,0.017,Sort,10.0
+Q1_customer_orders,54,Baseline,3,0.221,0.015,Sort,10.0
+Q1_customer_orders,55,Baseline,1,0.217,0.015,Sort,10.0
+Q1_customer_orders,55,Baseline,2,0.21,0.015,Sort,10.0
+Q1_customer_orders,55,Baseline,3,0.212,0.015,Sort,10.0
+Q1_customer_orders,56,Baseline,1,0.218,0.015,Sort,10.0
+Q1_customer_orders,56,Baseline,2,0.217,0.015,Sort,10.0
+Q1_customer_orders,56,Baseline,3,0.228,0.016,Sort,10.0
+Q1_customer_orders,57,Baseline,1,0.229,0.027,Sort,10.0
+Q1_customer_orders,57,Baseline,2,0.215,0.024,Sort,10.0
+Q1_customer_orders,57,Baseline,3,0.214,0.019,Sort,10.0
+Q1_customer_orders,58,Baseline,1,0.215,0.016,Sort,10.0
+Q1_customer_orders,58,Baseline,2,0.217,0.016,Sort,10.0
+Q1_customer_orders,58,Baseline,3,0.216,0.015,Sort,10.0
+Q1_customer_orders,59,Baseline,1,0.204,0.015,Sort,10.0
+Q1_customer_orders,59,Baseline,2,0.205,0.015,Sort,10.0
+Q1_customer_orders,59,Baseline,3,0.208,0.015,Sort,10.0
+Q1_customer_orders,60,Baseline,1,0.204,0.015,Sort,10.0
+Q1_customer_orders,60,Baseline,2,0.211,0.015,Sort,10.0
+Q1_customer_orders,60,Baseline,3,0.23,0.029,Sort,10.0
+Q1_customer_orders,61,Baseline,1,0.242,0.015,Sort,10.0
+Q1_customer_orders,61,Baseline,2,0.234,0.017,Sort,10.0
+Q1_customer_orders,61,Baseline,3,0.233,0.016,Sort,10.0
+Q1_customer_orders,62,Baseline,1,0.254,0.033,Sort,10.0
+Q1_customer_orders,62,Baseline,2,0.24,0.017,Sort,10.0
+Q1_customer_orders,62,Baseline,3,0.228,0.017,Sort,10.0
+Q1_customer_orders,63,Baseline,1,0.233,0.017,Sort,10.0
+Q1_customer_orders,63,Baseline,2,0.232,0.016,Sort,10.0
+Q1_customer_orders,63,Baseline,3,0.241,0.017,Sort,10.0
+Q1_customer_orders,64,Baseline,1,0.235,0.017,Sort,10.0
+Q1_customer_orders,64,Baseline,2,0.239,0.017,Sort,10.0
+Q1_customer_orders,64,Baseline,3,0.237,0.016,Sort,10.0
+Q1_customer_orders,65,Baseline,1,0.231,0.015,Sort,10.0
+Q1_customer_orders,65,Baseline,2,0.211,0.015,Sort,10.0
+Q1_customer_orders,65,Baseline,3,0.217,0.015,Sort,10.0
+Q1_customer_orders,66,Baseline,1,0.222,0.016,Sort,10.0
+Q1_customer_orders,66,Baseline,2,0.219,0.015,Sort,10.0
+Q1_customer_orders,66,Baseline,3,0.219,0.015,Sort,10.0
+Q1_customer_orders,67,Baseline,1,0.217,0.015,Sort,10.0
+Q1_customer_orders,67,Baseline,2,0.215,0.015,Sort,10.0
+Q1_customer_orders,67,Baseline,3,0.215,0.019,Sort,10.0
+Q1_customer_orders,68,Baseline,1,0.207,0.015,Sort,10.0
+Q1_customer_orders,68,Baseline,2,0.214,0.015,Sort,10.0
+Q1_customer_orders,68,Baseline,3,0.217,0.015,Sort,10.0
+Q1_customer_orders,69,Baseline,1,0.214,0.015,Sort,10.0
+Q1_customer_orders,69,Baseline,2,0.217,0.026,Sort,10.0
+Q1_customer_orders,69,Baseline,3,0.217,0.029,Sort,10.0
+Q1_customer_orders,70,Baseline,1,0.249,0.022,Sort,10.0
+Q1_customer_orders,70,Baseline,2,0.305,0.03,Sort,10.0
+Q1_customer_orders,70,Baseline,3,0.401,0.228,Sort,10.0
+Q1_customer_orders,71,Baseline,1,0.234,0.029,Sort,10.0
+Q1_customer_orders,71,Baseline,2,0.237,0.025,Sort,10.0
+Q1_customer_orders,71,Baseline,3,0.244,0.03,Sort,10.0
+Q1_customer_orders,72,Baseline,1,0.246,0.033,Sort,10.0
+Q1_customer_orders,72,Baseline,2,0.228,0.024,Sort,10.0
+Q1_customer_orders,72,Baseline,3,0.209,0.027,Sort,10.0
+Q1_customer_orders,73,Baseline,1,0.211,0.019,Sort,10.0
+Q1_customer_orders,73,Baseline,2,0.312,0.016,Sort,10.0
+Q1_customer_orders,73,Baseline,3,0.208,0.016,Sort,10.0
+Q1_customer_orders,74,Baseline,1,0.205,0.015,Sort,10.0
+Q1_customer_orders,74,Baseline,2,0.207,0.015,Sort,10.0
+Q1_customer_orders,74,Baseline,3,0.211,0.015,Sort,10.0
+Q1_customer_orders,75,Baseline,1,0.199,0.017,Sort,10.0
+Q1_customer_orders,75,Baseline,2,0.215,0.035,Sort,10.0
+Q1_customer_orders,75,Baseline,3,0.204,0.025,Sort,10.0
+Q1_customer_orders,76,Baseline,1,0.2,0.019,Sort,10.0
+Q1_customer_orders,76,Baseline,2,0.205,0.016,Sort,10.0
+Q1_customer_orders,76,Baseline,3,0.194,0.015,Sort,10.0
+Q1_customer_orders,77,Baseline,1,0.236,0.016,Sort,10.0
+Q1_customer_orders,77,Baseline,2,0.207,0.017,Sort,10.0
+Q1_customer_orders,77,Baseline,3,0.204,0.015,Sort,10.0
+Q1_customer_orders,78,Baseline,1,0.202,0.014,Sort,10.0
+Q1_customer_orders,78,Baseline,2,0.253,0.014,Sort,10.0
+Q1_customer_orders,78,Baseline,3,0.219,0.03,Sort,10.0
+Q1_customer_orders,79,Baseline,1,0.214,0.028,Sort,10.0
+Q1_customer_orders,79,Baseline,2,0.21,0.021,Sort,10.0
+Q1_customer_orders,79,Baseline,3,0.207,0.017,Sort,10.0
+Q1_customer_orders,80,Baseline,1,0.204,0.016,Sort,10.0
+Q1_customer_orders,80,Baseline,2,0.203,0.015,Sort,10.0
+Q1_customer_orders,80,Baseline,3,0.201,0.014,Sort,10.0
+Q1_customer_orders,81,Baseline,1,0.2,0.014,Sort,10.0
+Q1_customer_orders,81,Baseline,2,0.197,0.014,Sort,10.0
+Q1_customer_orders,81,Baseline,3,0.201,0.013,Sort,10.0
+Q1_customer_orders,82,Baseline,1,0.198,0.014,Sort,10.0
+Q1_customer_orders,82,Baseline,2,0.201,0.014,Sort,10.0
+Q1_customer_orders,82,Baseline,3,0.213,0.015,Sort,10.0
+Q1_customer_orders,83,Baseline,1,0.197,0.014,Sort,10.0
+Q1_customer_orders,83,Baseline,2,0.217,0.024,Sort,10.0
+Q1_customer_orders,83,Baseline,3,0.199,0.02,Sort,10.0
+Q1_customer_orders,84,Baseline,1,0.217,0.015,Sort,10.0
+Q1_customer_orders,84,Baseline,2,0.217,0.016,Sort,10.0
+Q1_customer_orders,84,Baseline,3,0.222,0.016,Sort,10.0
+Q1_customer_orders,85,Baseline,1,0.219,0.016,Sort,10.0
+Q1_customer_orders,85,Baseline,2,0.222,0.018,Sort,10.0
+Q1_customer_orders,85,Baseline,3,0.227,0.016,Sort,10.0
+Q1_customer_orders,86,Baseline,1,0.214,0.016,Sort,10.0
+Q1_customer_orders,86,Baseline,2,0.217,0.016,Sort,10.0
+Q1_customer_orders,86,Baseline,3,0.217,0.015,Sort,10.0
+Q1_customer_orders,87,Baseline,1,0.212,0.015,Sort,10.0
+Q1_customer_orders,87,Baseline,2,0.213,0.018,Sort,10.0
+Q1_customer_orders,87,Baseline,3,0.214,0.015,Sort,10.0
+Q1_customer_orders,88,Baseline,1,0.22,0.015,Sort,10.0
+Q1_customer_orders,88,Baseline,2,0.237,0.02,Sort,10.0
+Q1_customer_orders,88,Baseline,3,0.272,0.016,Sort,10.0
+Q1_customer_orders,89,Baseline,1,0.223,0.024,Sort,10.0
+Q1_customer_orders,89,Baseline,2,0.228,0.019,Sort,10.0
+Q1_customer_orders,89,Baseline,3,0.221,0.018,Sort,10.0
+Q1_customer_orders,90,Baseline,1,0.226,0.031,Sort,10.0
+Q1_customer_orders,90,Baseline,2,0.237,0.022,Sort,10.0
+Q1_customer_orders,90,Baseline,3,0.223,0.019,Sort,10.0
+Q1_customer_orders,91,Baseline,1,0.222,0.017,Sort,10.0
+Q1_customer_orders,91,Baseline,2,0.217,0.016,Sort,10.0
+Q1_customer_orders,91,Baseline,3,0.212,0.016,Sort,10.0
+Q1_customer_orders,92,Baseline,1,0.286,0.015,Sort,10.0
+Q1_customer_orders,92,Baseline,2,0.215,0.028,Sort,10.0
+Q1_customer_orders,92,Baseline,3,0.211,0.022,Sort,10.0
+Q1_customer_orders,93,Baseline,1,0.21,0.017,Sort,10.0
+Q1_customer_orders,93,Baseline,2,0.205,0.015,Sort,10.0
+Q1_customer_orders,93,Baseline,3,0.206,0.014,Sort,10.0
+Q1_customer_orders,94,Baseline,1,0.194,0.014,Sort,10.0
+Q1_customer_orders,94,Baseline,2,0.205,0.015,Sort,10.0
+Q1_customer_orders,94,Baseline,3,0.233,0.014,Sort,10.0
+Q1_customer_orders,95,Baseline,1,0.199,0.014,Sort,10.0
+Q1_customer_orders,95,Baseline,2,0.2,0.014,Sort,10.0
+Q1_customer_orders,95,Baseline,3,0.202,0.014,Sort,10.0
+Q1_customer_orders,96,Baseline,1,0.203,0.014,Sort,10.0
+Q1_customer_orders,96,Baseline,2,0.202,0.014,Sort,10.0
+Q1_customer_orders,96,Baseline,3,0.207,0.014,Sort,10.0
+Q1_customer_orders,97,Baseline,1,0.222,0.015,Sort,10.0
+Q1_customer_orders,97,Baseline,2,0.291,0.029,Sort,10.0
+Q1_customer_orders,97,Baseline,3,0.226,0.025,Sort,10.0
+Q1_customer_orders,98,Baseline,1,0.265,0.023,Sort,10.0
+Q1_customer_orders,98,Baseline,2,0.266,0.02,Sort,10.0
+Q1_customer_orders,98,Baseline,3,0.263,0.02,Sort,10.0
+Q1_customer_orders,99,Baseline,1,0.237,0.021,Sort,10.0
+Q1_customer_orders,99,Baseline,2,0.231,0.017,Sort,10.0
+Q1_customer_orders,99,Baseline,3,0.234,0.017,Sort,10.0
+Q1_customer_orders,100,Baseline,1,0.236,0.017,Sort,10.0
+Q1_customer_orders,100,Baseline,2,0.246,0.016,Sort,10.0
+Q1_customer_orders,100,Baseline,3,0.23,0.017,Sort,10.0
+Q1_customer_orders,1,Indexed,1,0.066,1.143,Index Scan,10.0
+Q1_customer_orders,1,Indexed,2,0.01,0.032,Index Scan,10.0
+Q1_customer_orders,1,Indexed,3,0.008,0.025,Index Scan,10.0
+Q1_customer_orders,2,Indexed,1,0.007,0.025,Index Scan,10.0
+Q1_customer_orders,2,Indexed,2,0.006,0.019,Index Scan,10.0
+Q1_customer_orders,2,Indexed,3,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,3,Indexed,1,0.011,0.035,Index Scan,10.0
+Q1_customer_orders,3,Indexed,2,0.011,0.032,Index Scan,10.0
+Q1_customer_orders,3,Indexed,3,0.011,0.032,Index Scan,10.0
+Q1_customer_orders,4,Indexed,1,0.011,0.032,Index Scan,10.0
+Q1_customer_orders,4,Indexed,2,0.011,0.041,Index Scan,10.0
+Q1_customer_orders,4,Indexed,3,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,5,Indexed,1,0.008,0.03,Index Scan,10.0
+Q1_customer_orders,5,Indexed,2,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,5,Indexed,3,0.011,0.033,Index Scan,10.0
+Q1_customer_orders,6,Indexed,1,0.011,0.028,Index Scan,10.0
+Q1_customer_orders,6,Indexed,2,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,6,Indexed,3,0.007,0.018,Index Scan,10.0
+Q1_customer_orders,7,Indexed,1,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,7,Indexed,2,0.006,0.019,Index Scan,10.0
+Q1_customer_orders,7,Indexed,3,0.011,0.032,Index Scan,10.0
+Q1_customer_orders,8,Indexed,1,0.009,0.03,Index Scan,10.0
+Q1_customer_orders,8,Indexed,2,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,8,Indexed,3,0.009,0.016,Index Scan,10.0
+Q1_customer_orders,9,Indexed,1,0.006,0.022,Index Scan,10.0
+Q1_customer_orders,9,Indexed,2,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,9,Indexed,3,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,10,Indexed,1,0.005,0.019,Index Scan,10.0
+Q1_customer_orders,10,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,10,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,11,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,11,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,11,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,12,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,12,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,12,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,13,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,13,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,13,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,14,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,14,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,14,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,15,Indexed,1,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,15,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,15,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,16,Indexed,1,0.01,0.032,Index Scan,10.0
+Q1_customer_orders,16,Indexed,2,0.01,0.04,Index Scan,10.0
+Q1_customer_orders,16,Indexed,3,0.009,0.026,Index Scan,10.0
+Q1_customer_orders,17,Indexed,1,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,17,Indexed,2,0.01,0.032,Index Scan,10.0
+Q1_customer_orders,17,Indexed,3,0.008,0.025,Index Scan,10.0
+Q1_customer_orders,18,Indexed,1,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,18,Indexed,2,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,18,Indexed,3,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,19,Indexed,1,0.009,0.026,Index Scan,10.0
+Q1_customer_orders,19,Indexed,2,0.006,0.019,Index Scan,10.0
+Q1_customer_orders,19,Indexed,3,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,20,Indexed,1,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,20,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,20,Indexed,3,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,21,Indexed,1,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,21,Indexed,2,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,21,Indexed,3,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,22,Indexed,1,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,22,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,22,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,23,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,23,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,23,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,24,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,24,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,24,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,25,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,25,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,25,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,26,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,26,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,26,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,27,Indexed,1,0.013,0.015,Index Scan,10.0
+Q1_customer_orders,27,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,27,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,28,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,28,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,28,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,29,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,29,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,29,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,30,Indexed,1,0.006,0.014,Index Scan,10.0
+Q1_customer_orders,30,Indexed,2,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,30,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,31,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,31,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,31,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,32,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,32,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,32,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,33,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,33,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,33,Indexed,3,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,34,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,34,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,34,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,35,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,35,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,35,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,36,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,36,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,36,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,37,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,37,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,37,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,38,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,38,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,38,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,39,Indexed,1,0.011,0.035,Index Scan,10.0
+Q1_customer_orders,39,Indexed,2,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,39,Indexed,3,0.006,0.022,Index Scan,10.0
+Q1_customer_orders,40,Indexed,1,0.01,0.03,Index Scan,10.0
+Q1_customer_orders,40,Indexed,2,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,40,Indexed,3,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,41,Indexed,1,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,41,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,41,Indexed,3,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,42,Indexed,1,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,42,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,42,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,43,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,43,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,43,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,44,Indexed,1,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,44,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,44,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,45,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,45,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,45,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,46,Indexed,1,0.011,0.034,Index Scan,10.0
+Q1_customer_orders,46,Indexed,2,0.009,0.028,Index Scan,10.0
+Q1_customer_orders,46,Indexed,3,0.011,0.035,Index Scan,10.0
+Q1_customer_orders,47,Indexed,1,0.011,0.034,Index Scan,10.0
+Q1_customer_orders,47,Indexed,2,0.011,0.035,Index Scan,10.0
+Q1_customer_orders,47,Indexed,3,0.011,0.037,Index Scan,10.0
+Q1_customer_orders,48,Indexed,1,0.008,0.026,Index Scan,10.0
+Q1_customer_orders,48,Indexed,2,0.01,0.029,Index Scan,10.0
+Q1_customer_orders,48,Indexed,3,0.01,0.033,Index Scan,10.0
+Q1_customer_orders,49,Indexed,1,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,49,Indexed,2,0.009,0.03,Index Scan,10.0
+Q1_customer_orders,49,Indexed,3,0.009,0.029,Index Scan,10.0
+Q1_customer_orders,50,Indexed,1,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,50,Indexed,2,0.009,0.028,Index Scan,10.0
+Q1_customer_orders,50,Indexed,3,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,51,Indexed,1,0.009,0.03,Index Scan,10.0
+Q1_customer_orders,51,Indexed,2,0.01,0.03,Index Scan,10.0
+Q1_customer_orders,51,Indexed,3,0.007,0.025,Index Scan,10.0
+Q1_customer_orders,52,Indexed,1,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,52,Indexed,2,0.009,0.029,Index Scan,10.0
+Q1_customer_orders,52,Indexed,3,0.009,0.027,Index Scan,10.0
+Q1_customer_orders,53,Indexed,1,0.033,0.026,Index Scan,10.0
+Q1_customer_orders,53,Indexed,2,0.011,0.03,Index Scan,10.0
+Q1_customer_orders,53,Indexed,3,0.01,0.028,Index Scan,10.0
+Q1_customer_orders,54,Indexed,1,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,54,Indexed,2,0.008,0.019,Index Scan,10.0
+Q1_customer_orders,54,Indexed,3,0.012,0.031,Index Scan,10.0
+Q1_customer_orders,55,Indexed,1,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,55,Indexed,2,0.011,0.034,Index Scan,10.0
+Q1_customer_orders,55,Indexed,3,0.007,0.023,Index Scan,10.0
+Q1_customer_orders,56,Indexed,1,0.011,0.035,Index Scan,10.0
+Q1_customer_orders,56,Indexed,2,0.011,0.033,Index Scan,10.0
+Q1_customer_orders,56,Indexed,3,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,57,Indexed,1,0.01,0.032,Index Scan,10.0
+Q1_customer_orders,57,Indexed,2,0.009,0.027,Index Scan,10.0
+Q1_customer_orders,57,Indexed,3,0.009,0.028,Index Scan,10.0
+Q1_customer_orders,58,Indexed,1,0.009,0.028,Index Scan,10.0
+Q1_customer_orders,58,Indexed,2,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,58,Indexed,3,0.011,0.03,Index Scan,10.0
+Q1_customer_orders,59,Indexed,1,0.011,0.029,Index Scan,10.0
+Q1_customer_orders,59,Indexed,2,0.009,0.026,Index Scan,10.0
+Q1_customer_orders,59,Indexed,3,0.011,0.031,Index Scan,10.0
+Q1_customer_orders,60,Indexed,1,0.009,0.027,Index Scan,10.0
+Q1_customer_orders,60,Indexed,2,0.01,0.029,Index Scan,10.0
+Q1_customer_orders,60,Indexed,3,0.011,0.037,Index Scan,10.0
+Q1_customer_orders,61,Indexed,1,0.009,0.028,Index Scan,10.0
+Q1_customer_orders,61,Indexed,2,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,61,Indexed,3,0.012,0.036,Index Scan,10.0
+Q1_customer_orders,62,Indexed,1,0.009,0.03,Index Scan,10.0
+Q1_customer_orders,62,Indexed,2,0.012,0.036,Index Scan,10.0
+Q1_customer_orders,62,Indexed,3,0.01,0.029,Index Scan,10.0
+Q1_customer_orders,63,Indexed,1,0.013,0.039,Index Scan,10.0
+Q1_customer_orders,63,Indexed,2,0.012,0.036,Index Scan,10.0
+Q1_customer_orders,63,Indexed,3,0.011,0.039,Index Scan,10.0
+Q1_customer_orders,64,Indexed,1,0.008,0.026,Index Scan,10.0
+Q1_customer_orders,64,Indexed,2,0.012,0.036,Index Scan,10.0
+Q1_customer_orders,64,Indexed,3,0.009,0.029,Index Scan,10.0
+Q1_customer_orders,65,Indexed,1,0.011,0.029,Index Scan,10.0
+Q1_customer_orders,65,Indexed,2,0.012,0.037,Index Scan,10.0
+Q1_customer_orders,65,Indexed,3,0.009,0.026,Index Scan,10.0
+Q1_customer_orders,66,Indexed,1,0.012,0.033,Index Scan,10.0
+Q1_customer_orders,66,Indexed,2,0.009,0.027,Index Scan,10.0
+Q1_customer_orders,66,Indexed,3,0.006,0.02,Index Scan,10.0
+Q1_customer_orders,67,Indexed,1,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,67,Indexed,2,0.009,0.03,Index Scan,10.0
+Q1_customer_orders,67,Indexed,3,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,68,Indexed,1,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,68,Indexed,2,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,68,Indexed,3,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,69,Indexed,1,0.007,0.021,Index Scan,10.0
+Q1_customer_orders,69,Indexed,2,0.009,0.048,Index Scan,10.0
+Q1_customer_orders,69,Indexed,3,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,70,Indexed,1,0.014,0.039,Index Scan,10.0
+Q1_customer_orders,70,Indexed,2,0.007,0.023,Index Scan,10.0
+Q1_customer_orders,70,Indexed,3,0.006,0.021,Index Scan,10.0
+Q1_customer_orders,71,Indexed,1,0.006,0.026,Index Scan,10.0
+Q1_customer_orders,71,Indexed,2,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,71,Indexed,3,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,72,Indexed,1,0.005,0.019,Index Scan,10.0
+Q1_customer_orders,72,Indexed,2,0.007,0.024,Index Scan,10.0
+Q1_customer_orders,72,Indexed,3,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,73,Indexed,1,0.008,0.025,Index Scan,10.0
+Q1_customer_orders,73,Indexed,2,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,73,Indexed,3,0.006,0.016,Index Scan,10.0
+Q1_customer_orders,74,Indexed,1,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,74,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,74,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,75,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,75,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,75,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,76,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,76,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,76,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,77,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,77,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,77,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,78,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,78,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,78,Indexed,3,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,79,Indexed,1,0.031,0.014,Index Scan,10.0
+Q1_customer_orders,79,Indexed,2,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,79,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,80,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,80,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,80,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,81,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,81,Indexed,2,0.006,0.014,Index Scan,10.0
+Q1_customer_orders,81,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,82,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,82,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,82,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,83,Indexed,1,0.01,0.031,Index Scan,10.0
+Q1_customer_orders,83,Indexed,2,0.011,0.032,Index Scan,10.0
+Q1_customer_orders,83,Indexed,3,0.008,0.023,Index Scan,10.0
+Q1_customer_orders,84,Indexed,1,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,84,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,84,Indexed,3,0.008,0.026,Index Scan,10.0
+Q1_customer_orders,85,Indexed,1,0.013,0.039,Index Scan,10.0
+Q1_customer_orders,85,Indexed,2,0.007,0.022,Index Scan,10.0
+Q1_customer_orders,85,Indexed,3,0.005,0.017,Index Scan,10.0
+Q1_customer_orders,86,Indexed,1,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,86,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,86,Indexed,3,0.01,0.03,Index Scan,10.0
+Q1_customer_orders,87,Indexed,1,0.011,0.034,Index Scan,10.0
+Q1_customer_orders,87,Indexed,2,0.008,0.024,Index Scan,10.0
+Q1_customer_orders,87,Indexed,3,0.006,0.019,Index Scan,10.0
+Q1_customer_orders,88,Indexed,1,0.009,0.02,Index Scan,10.0
+Q1_customer_orders,88,Indexed,2,0.012,0.035,Index Scan,10.0
+Q1_customer_orders,88,Indexed,3,0.009,0.026,Index Scan,10.0
+Q1_customer_orders,89,Indexed,1,0.006,0.021,Index Scan,10.0
+Q1_customer_orders,89,Indexed,2,0.006,0.017,Index Scan,10.0
+Q1_customer_orders,89,Indexed,3,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,90,Indexed,1,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,90,Indexed,2,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,90,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,91,Indexed,1,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,91,Indexed,2,0.006,0.016,Index Scan,10.0
+Q1_customer_orders,91,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,92,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,92,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,92,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,93,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,93,Indexed,2,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,93,Indexed,3,0.006,0.015,Index Scan,10.0
+Q1_customer_orders,94,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,94,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,94,Indexed,3,0.004,0.014,Index Scan,10.0
+Q1_customer_orders,95,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,95,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,95,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,96,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,96,Indexed,2,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,96,Indexed,3,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,97,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,97,Indexed,2,0.004,0.014,Index Scan,10.0
+Q1_customer_orders,97,Indexed,3,0.004,0.014,Index Scan,10.0
+Q1_customer_orders,98,Indexed,1,0.005,0.014,Index Scan,10.0
+Q1_customer_orders,98,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,98,Indexed,3,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,99,Indexed,1,0.005,0.015,Index Scan,10.0
+Q1_customer_orders,99,Indexed,2,0.005,0.016,Index Scan,10.0
+Q1_customer_orders,99,Indexed,3,0.013,0.032,Index Scan,10.0
+Q1_customer_orders,100,Indexed,1,0.008,0.022,Index Scan,10.0
+Q1_customer_orders,100,Indexed,2,0.006,0.018,Index Scan,10.0
+Q1_customer_orders,100,Indexed,3,0.005,0.016,Index Scan,10.0
+Q2_order_status,DELIVERED,Baseline,1,0.947,0.708,Sort,5000.0
+Q2_order_status,DELIVERED,Baseline,2,0.958,0.023,Sort,5000.0
+Q2_order_status,DELIVERED,Baseline,3,1.249,0.019,Sort,5000.0
+Q2_order_status,SHIPPED,Baseline,1,1.38,0.056,Sort,3000.0
+Q2_order_status,SHIPPED,Baseline,2,1.181,0.038,Sort,3000.0
+Q2_order_status,SHIPPED,Baseline,3,1.05,0.037,Sort,3000.0
+Q2_order_status,PLACED,Baseline,1,0.854,0.037,Sort,2000.0
+Q2_order_status,PLACED,Baseline,2,0.706,0.044,Sort,2000.0
+Q2_order_status,PLACED,Baseline,3,0.711,0.04,Sort,2000.0
+Q2_order_status,DELIVERED,Indexed,1,1.14,2.035,Index Scan,5000.0
+Q2_order_status,DELIVERED,Indexed,2,0.881,0.054,Index Scan,5000.0
+Q2_order_status,DELIVERED,Indexed,3,0.798,0.033,Index Scan,5000.0
+Q2_order_status,SHIPPED,Indexed,1,0.552,0.038,Index Scan,3000.0
+Q2_order_status,SHIPPED,Indexed,2,0.471,0.029,Index Scan,3000.0
+Q2_order_status,SHIPPED,Indexed,3,0.454,0.027,Index Scan,3000.0
+Q2_order_status,PLACED,Indexed,1,0.39,0.027,Sort,2000.0
+Q2_order_status,PLACED,Indexed,2,0.373,0.026,Sort,2000.0
+Q2_order_status,PLACED,Indexed,3,0.363,0.024,Sort,2000.0
+Q4_low_stock,10,Baseline,1,0.067,1.355,Sort,20.0
+Q4_low_stock,10,Baseline,2,0.041,0.026,Sort,20.0
+Q4_low_stock,10,Baseline,3,0.036,0.019,Sort,20.0
+Q4_low_stock,25,Baseline,1,0.039,0.017,Sort,50.0
+Q4_low_stock,25,Baseline,2,0.041,0.016,Sort,50.0
+Q4_low_stock,25,Baseline,3,0.04,0.017,Sort,50.0
+Q4_low_stock,50,Baseline,1,0.047,0.015,Sort,100.0
+Q4_low_stock,50,Baseline,2,0.045,0.014,Sort,100.0
+Q4_low_stock,50,Baseline,3,0.045,0.014,Sort,100.0
+Q4_low_stock,75,Baseline,1,0.064,0.016,Sort,150.0
+Q4_low_stock,75,Baseline,2,0.077,0.036,Sort,150.0
+Q4_low_stock,75,Baseline,3,0.068,0.025,Sort,150.0
+Q4_low_stock,100,Baseline,1,0.061,0.017,Sort,200.0
+Q4_low_stock,100,Baseline,2,0.059,0.015,Sort,200.0
+Q4_low_stock,100,Baseline,3,0.109,0.014,Sort,200.0
+Q4_low_stock,150,Baseline,1,0.087,0.028,Sort,300.0
+Q4_low_stock,150,Baseline,2,0.081,0.027,Sort,300.0
+Q4_low_stock,150,Baseline,3,0.084,0.029,Sort,300.0
+Q4_low_stock,200,Baseline,1,0.108,0.027,Sort,400.0
+Q4_low_stock,200,Baseline,2,0.1,0.03,Sort,400.0
+Q4_low_stock,200,Baseline,3,0.092,0.023,Sort,400.0
+Q4_low_stock,250,Baseline,1,0.107,0.017,Sort,500.0
+Q4_low_stock,250,Baseline,2,0.103,0.015,Sort,500.0
+Q4_low_stock,250,Baseline,3,0.104,0.014,Sort,500.0
+Q4_low_stock,300,Baseline,1,0.119,0.013,Sort,600.0
+Q4_low_stock,300,Baseline,2,0.113,0.014,Sort,600.0
+Q4_low_stock,300,Baseline,3,0.112,0.014,Sort,600.0
+Q4_low_stock,400,Baseline,1,0.156,0.027,Sort,800.0
+Q4_low_stock,400,Baseline,2,0.138,0.019,Sort,800.0
+Q4_low_stock,400,Baseline,3,0.137,0.016,Sort,800.0
+Q4_low_stock,10,Indexed,1,0.024,0.904,Sort,20.0
+Q4_low_stock,10,Indexed,2,0.018,0.033,Sort,20.0
+Q4_low_stock,10,Indexed,3,0.016,0.028,Sort,20.0
+Q4_low_stock,25,Indexed,1,0.034,0.041,Sort,50.0
+Q4_low_stock,25,Indexed,2,0.031,0.041,Sort,50.0
+Q4_low_stock,25,Indexed,3,0.025,0.034,Sort,50.0
+Q4_low_stock,50,Indexed,1,0.03,0.026,Sort,100.0
+Q4_low_stock,50,Indexed,2,0.03,0.027,Sort,100.0
+Q4_low_stock,50,Indexed,3,0.028,0.024,Sort,100.0
+Q4_low_stock,75,Indexed,1,0.039,0.022,Sort,150.0
+Q4_low_stock,75,Indexed,2,0.043,0.025,Sort,150.0
+Q4_low_stock,75,Indexed,3,0.04,0.025,Sort,150.0
+Q4_low_stock,100,Indexed,1,0.045,0.022,Sort,200.0
+Q4_low_stock,100,Indexed,2,0.046,0.022,Sort,200.0
+Q4_low_stock,100,Indexed,3,0.045,0.021,Sort,200.0
+Q4_low_stock,150,Indexed,1,0.073,0.017,Sort,300.0
+Q4_low_stock,150,Indexed,2,0.074,0.018,Sort,300.0
+Q4_low_stock,150,Indexed,3,0.073,0.017,Sort,300.0
+Q4_low_stock,200,Indexed,1,0.086,0.016,Sort,400.0
+Q4_low_stock,200,Indexed,2,0.104,0.034,Sort,400.0
+Q4_low_stock,200,Indexed,3,0.088,0.024,Sort,400.0
+Q4_low_stock,250,Indexed,1,0.105,0.02,Sort,500.0
+Q4_low_stock,250,Indexed,2,0.11,0.019,Sort,500.0
+Q4_low_stock,250,Indexed,3,0.108,0.021,Sort,500.0
+Q4_low_stock,300,Indexed,1,0.228,0.026,Sort,600.0
+Q4_low_stock,300,Indexed,2,0.132,0.032,Sort,600.0
+Q4_low_stock,300,Indexed,3,0.122,0.023,Sort,600.0
+Q4_low_stock,400,Indexed,1,0.142,0.019,Sort,800.0
+Q4_low_stock,400,Indexed,2,0.143,0.018,Sort,800.0
+Q4_low_stock,400,Indexed,3,0.142,0.017,Sort,800.0

@@ -1,0 +1,8 @@
+method,test_configurations,true_negative_count,accuracy,balanced_accuracy,mean_chosen_execution_ms,sum_chosen_execution_ms
+Always index,29,1,0.9655,0.5,0.029966,0.869
+Never index,29,1,0.0345,0.5,0.245966,7.133
+Rule selectivity 30pct,29,1,1.0,1.0,0.029828,0.865
+Random Forest full,29,1,0.9655,0.9821,0.05431,1.575
+Ablation no threshold,29,1,0.931,0.9643,0.05469,1.586
+Ablation no status,29,1,0.9655,0.9821,0.05431,1.575
+Ablation query only,29,1,0.931,0.9643,0.05469,1.586

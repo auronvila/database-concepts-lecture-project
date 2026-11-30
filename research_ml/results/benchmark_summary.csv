@@ -1,0 +1,6 @@
+query,runs,mean_ms,median_ms,min_ms,max_ms
+Q1_customer_orders,20,0.0065,0.005,0.005,0.011
+Q2_order_status,20,0.6708,0.649,0.628,0.819
+Q3_sales_analysis,20,6.941,6.834,6.111,8.835
+Q4_low_stock,20,0.0296,0.029,0.026,0.042
+Q5_category_revenue,20,12.734,12.776,11.537,13.858

@@ -1,0 +1,41 @@
+method,run,execution_time_ms,planning_time_ms,plan_type
+Baseline,1,0.209,0.02,Sort
+Baseline,2,0.188,0.016,Sort
+Baseline,3,0.194,0.017,Sort
+Baseline,4,0.206,0.015,Sort
+Baseline,5,0.206,0.018,Sort
+Baseline,6,0.185,0.013,Sort
+Baseline,7,0.19,0.013,Sort
+Baseline,8,0.19,0.013,Sort
+Baseline,9,0.191,0.013,Sort
+Baseline,10,0.202,0.014,Sort
+Baseline,11,0.201,0.014,Sort
+Baseline,12,0.193,0.013,Sort
+Baseline,13,0.183,0.013,Sort
+Baseline,14,0.199,0.013,Sort
+Baseline,15,0.204,0.013,Sort
+Baseline,16,0.213,0.015,Sort
+Baseline,17,0.212,0.015,Sort
+Baseline,18,0.217,0.015,Sort
+Baseline,19,0.223,0.014,Sort
+Baseline,20,0.23,0.015,Sort
+Indexed,1,0.013,0.038,Index Scan
+Indexed,2,0.009,0.026,Index Scan
+Indexed,3,0.008,0.024,Index Scan
+Indexed,4,0.006,0.018,Index Scan
+Indexed,5,0.01,0.034,Index Scan
+Indexed,6,0.008,0.023,Index Scan
+Indexed,7,0.006,0.018,Index Scan
+Indexed,8,0.011,0.033,Index Scan
+Indexed,9,0.01,0.033,Index Scan
+Indexed,10,0.011,0.035,Index Scan
+Indexed,11,0.01,0.033,Index Scan
+Indexed,12,0.01,0.032,Index Scan
+Indexed,13,0.011,0.033,Index Scan
+Indexed,14,0.011,0.032,Index Scan
+Indexed,15,0.01,0.031,Index Scan
+Indexed,16,0.008,0.024,Index Scan
+Indexed,17,0.006,0.019,Index Scan
+Indexed,18,0.005,0.017,Index Scan
+Indexed,19,0.005,0.017,Index Scan
+Indexed,20,0.005,0.016,Index Scan

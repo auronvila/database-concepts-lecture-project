@@ -1,0 +1,4 @@
+query,count
+Q1_customer_orders,100
+Q2_order_status,3
+Q4_low_stock,10

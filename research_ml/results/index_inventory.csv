@@ -1,0 +1,13 @@
+table_name,index_name,index_definition,index_size_bytes
+category,category_name_key,CREATE UNIQUE INDEX category_name_key ON public.category USING btree (name),16384
+category,category_pkey,CREATE UNIQUE INDEX category_pkey ON public.category USING btree (id),16384
+customer,customer_email_key,CREATE UNIQUE INDEX customer_email_key ON public.customer USING btree (email),114688
+customer,customer_pkey,CREATE UNIQUE INDEX customer_pkey ON public.customer USING btree (id),40960
+order,idx_order_customer_date,"CREATE INDEX idx_order_customer_date ON public.""order"" USING btree (customer_id, ordered_at DESC)",335872
+order,idx_order_status_date,"CREATE INDEX idx_order_status_date ON public.""order"" USING btree (status, ordered_at DESC)",114688
+order,order_pkey,"CREATE UNIQUE INDEX order_pkey ON public.""order"" USING btree (id)",245760
+order_item,idx_order_item_product,CREATE INDEX idx_order_item_product ON public.order_item USING btree (product_id),245760
+order_item,order_item_pkey,"CREATE UNIQUE INDEX order_item_pkey ON public.order_item USING btree (order_id, product_id)",925696
+product,idx_product_category,CREATE INDEX idx_product_category ON public.product USING btree (category_id),16384
+product,idx_product_stock,CREATE INDEX idx_product_stock ON public.product USING btree (stock),40960
+product,product_pkey,CREATE UNIQUE INDEX product_pkey ON public.product USING btree (id),40960
